@@ -8,7 +8,7 @@
     conforme o usuário seleciona cada senha na tabela.
 
 .NOTES
-    Nome do Arquivo : Check-Terms-Password-Protection-v3.ps1
+    Nome do Arquivo : Check-Terms-Password-Protection.ps1
     Autor           : Engenharia de Identidades / Segurança da Informação
     Versão          : 3.3.0
 #>
